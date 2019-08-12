@@ -1,6 +1,6 @@
 Vidéos
 ---
-
+- Introduction to AMQP/RabbitMQ: https://www.youtube.com/watch?v=GoIkHMCXFCU
 Articles
 ---
 
@@ -12,8 +12,8 @@ Tutorials
 
 Documentation
 ---
-- AMQPlib https://www.squaremobius.net/amqp.node/channel_api.html#overview
-- Rabbot https://github.com/arobson/rabbot
+- AMQPlib: https://www.squaremobius.net/amqp.node/channel_api.html#overview
+- Rabbot: https://github.com/arobson/rabbot
 
 Commands and tips
 ---
