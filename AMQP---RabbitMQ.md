@@ -8,11 +8,12 @@ Articles
 
 Tutorials
 ---
-- Official getting stated tutorials: https://www.rabbitmq.com/getstarted.html
+- Official getting started tutorials: https://www.rabbitmq.com/getstarted.html
 
 Documentation
 ---
 - AMQPlib https://www.squaremobius.net/amqp.node/channel_api.html#overview
+- Rabbot https://github.com/arobson/rabbot
 
 Commands and tips
 ---
