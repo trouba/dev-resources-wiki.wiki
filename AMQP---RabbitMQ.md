@@ -1,6 +1,9 @@
 Vidéos
 ---
-- Introduction to AMQP/RabbitMQ: https://www.youtube.com/watch?v=GoIkHMCXFCU
+- Historique AMQP et introduction RabbitMQ: https://www.youtube.com/watch?v=vnB21IkMjkY
+- RabbitMQ Exchange Types and its use cases with Examples: https://www.youtube.com/watch?v=Mjq8cLEVApE
+
+
 Articles
 ---
 
